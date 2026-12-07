@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO básico -->
+  <title>Bienvenido a Tu Espacio Digital | Página de bienvenida</title>
+  <meta name="description" content="Te damos la bienvenida a Tu Espacio Digital. Conoce este sitio, explora su contenido y comienza tu experiencia online.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="googlebot" content="index, follow">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#eaf4ff">
+  <meta name="color-scheme" content="light">
+
+  <!-- Open Graph: vista previa al compartir -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_UY">
+  <meta property="og:site_name" content="Tu Espacio Digital">
+  <meta property="og:title" content="Bienvenido a Tu Espacio Digital">
+  <meta property="og:description" content="Te damos la bienvenida. Explora el sitio y comienza tu experiencia online.">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bienvenido a Tu Espacio Digital">
+  <meta name="twitter:description" content="Te damos la bienvenida. Explora el sitio y comienza tu experiencia online.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Datos estructurados: describen el sitio sin inventar URL ni organización -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Tu Espacio Digital",
+    "description": "Página de bienvenida y punto de entrada a un espacio digital.",
+    "inLanguage": "es-UY"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header" aria-label="Encabezado del sitio">
+    <p class="eyebrow">TU ESPACIO DIGITAL</p>
+  </header>
+
+  <main id="contenido" class="welcome-card">
+    <h1>¡Bienvenido a Tu Espacio Digital!</h1>
+    <p>Nos alegra tenerte aquí. Este es el punto de partida para conocer nuestro espacio online. Explora y disfruta de esta experiencia.</p>
+    <button id="welcomeButton" type="button">Comenzar</button>
+    <p id="message" class="message" aria-live="polite"></p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Gracias por visitarnos.</p>
+  </footer>
+
+  <noscript>Para utilizar todas las funciones interactivas, activa JavaScript en tu navegador. El contenido principal de esta página sigue disponible.</noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>

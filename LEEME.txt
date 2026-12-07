@@ -1,0 +1,19 @@
+WEB DE BIENVENIDA - VERSION CON OPTIMIZACION SEO
+
+Archivos:
+- index.html: contenido, metadatos SEO, Open Graph, Twitter Cards y datos estructurados Schema.org.
+- styles.css: diseño adaptable.
+- script.js: interacción del botón.
+- favicon.svg: icono del sitio.
+- robots.txt: permite el rastreo general de los buscadores.
+
+IMPORTANTE PARA PUBLICAR Y MEJORAR EL SEO:
+1. Sustituye "Tu Espacio Digital" por el nombre real del proyecto.
+2. Adapta el título, la descripción y el texto a la temática y palabras clave reales. Una página genérica tiene pocas posibilidades de posicionarse para búsquedas concretas.
+3. Publica el sitio en un dominio propio con HTTPS.
+4. Cuando tengas el dominio definitivo, agrega en <head> una etiqueta canonical con la URL pública exacta. No se incluyó una URL inventada.
+5. Crea un sitemap.xml con las URLs públicas definitivas y agrega su dirección en robots.txt.
+6. Registra el dominio en Google Search Console y Bing Webmaster Tools, verifica la propiedad y envía el sitemap.
+7. Mantén contenido original, útil y actualizado. Los metadatos por sí solos no garantizan indexación ni una puntuación SEO del 100%.
+
+Para probarlo: extrae el ZIP y abre index.html en el navegador. Para que los buscadores lo indexen, debe estar publicado y ser accesible en internet.
